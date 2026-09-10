@@ -3,771 +3,232 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Água Viva | Preservação dos Ambientes Aquáticos</title>
-
-    <link rel="stylesheet" href="stley.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <header class="topo">
-
-    <div class="logo">
-        💧 Água Viva
-    </div>
-
+    <div class="logo">💧 Água Viva</div>
     <button class="menu-btn" onclick="abrirMenu()">☰</button>
 
     <nav id="nav">
-
-        <button class="nav-link active" onclick="mostrarJanela('janela1')">
-            01 · Problema
-        </button>
-
-        <button class="nav-link" onclick="mostrarJanela('janela2')">
-            02 · Dados
-        </button>
-
-        <button class="nav-link" onclick="mostrarJanela('janela3')">
-            03 · Soluções
-        </button>
-
-        <button class="nav-link" onclick="mostrarJanela('janela4')">
-            04 · Recuperação
-        </button>
-
-        <button class="nav-link" onclick="mostrarJanela('janela5')">
-            05 · Calculadora
-        </button>
-
+        <button class="nav-link active" onclick="mostrarJanela('janela1')">01 · Problema</button>
+        <button class="nav-link" onclick="mostrarJanela('janela2')">02 · Dados</button>
+        <button class="nav-link" onclick="mostrarJanela('janela3')">03 · ODS & Ações</button>
+        <button class="nav-link" onclick="mostrarJanela('janela4')">04 · Recuperação</button>
+        <button class="nav-link" onclick="mostrarJanela('janela5')">05 · Ferramentas</button>
     </nav>
-
 </header>
-
 
 <main>
 
-
-
-<section id="janela1" class="janela ativa">
-
-    <div class="hero">
-
-        <div class="hero-text">
-
-            <span class="tag">JANELA 01</span>
-
-            <h1>
-                Quando a floresta desaparece,
-                <span>a água sente.</span>
-            </h1>
-
-            <p>
-                O desmatamento próximo de rios, lagos e nascentes
-                pode aumentar a erosão, levar sedimentos para a água
-                e destruir habitats utilizados por peixes, anfíbios,
-                aves e outros animais.
-            </p>
-
-            <button class="cta" onclick="mostrarJanela('janela2')">
-                Ver os dados →
-            </button>
-
+    <!-- JANELA 01: PROBLEMA -->
+    <section id="janela1" class="janela ativa">
+        <div class="hero">
+            <div class="hero-text">
+                <span class="tag">JANELA 01</span>
+                <h1>Quando a floresta desaparece, <span>a água sente.</span></h1>
+                <p>O desmatamento próximo de rios, lagos e nascentes aumenta a erosão, contamina a água e destrói ecossistemas aquáticos.</p>
+                <button class="cta" onclick="mostrarJanela('janela2')">Ver os dados →</button>
+            </div>
+            <div class="hero-imagem">
+                <img src="https://miro.medium.com/v2/resize:fit:2000/1*17Mb5TIF9AE8ftFIDKluLQ.jpeg" alt="Ambiente aquático">
+                <div class="imagem-overlay"></div>
+            </div>
         </div>
 
-
-        <div class="hero-imagem">
-
-            <img
-                src="https://miro.medium.com/v2/resize:fit:2000/1*17Mb5TIF9AE8ftFIDKluLQ.jpeg"
-                alt="Ambiente aquático"
-            >
-
-            <div class="imagem-overlay"></div>
-
+        <div class="animais">
+            <span>🐬 Boto-vermelho</span>
+            <span>🦦 Ariranha</span>
+            <span>🐋 Peixe-boi</span>
+            <span>🐟 Peixes tropicais</span>
         </div>
 
-    </div>
-
-
-    <div class="animais">
-
-        <span>🐬 Boto-vermelho</span>
-        <span>🦦 Ariranha</span>
-        <span>🐋 Peixe-boi</span>
-        <span>🐟 Peixes</span>
-
-    </div>
-
-
-    <div class="cards">
-
-        <article class="card">
-
-            <div class="icone">🌳</div>
-
-            <h3>Desmatamento</h3>
-
-            <p>
-                A retirada da vegetação deixa o solo mais exposto
-                à chuva e pode aumentar a quantidade de terra
-                carregada para rios e lagos.
-            </p>
-
-        </article>
-
-
-        <article class="card">
-
-            <div class="icone">🧪</div>
-
-            <h3>Poluição</h3>
-
-            <p>
-                Esgoto, lixo, fertilizantes e outros contaminantes
-                podem alterar a qualidade da água e prejudicar
-                os organismos aquáticos.
-            </p>
-
-        </article>
-
-
-        <article class="card">
-
-            <div class="icone">🐟</div>
-
-            <h3>Vida aquática</h3>
-
-            <p>
-                Peixes, tartarugas, anfíbios, plantas aquáticas
-                e muitos outros seres dependem de ambientes
-                aquáticos equilibrados.
-            </p>
-
-        </article>
-
-    </div>
-
-</section>
-
-
-
-
-
-<section id="janela2" class="janela">
-
-    <div class="titulo-secao">
-
-        <span class="tag">JANELA 02</span>
-
-        <h2>
-            Números que ajudam a entender
-            <span>o problema</span>
-        </h2>
-
-        <p>
-            Alguns dados globais ajudam a mostrar a dimensão
-            dos problemas relacionados à poluição, ao saneamento
-            e ao desmatamento.
-        </p>
-
-    </div>
-
-
-    <div class="estatisticas">
-
-        <article class="estatistica">
-
-            <strong>80%</strong>
-
-            <h3>Poluição marinha</h3>
-
-            <p>
-                Uma grande parcela da poluição marinha tem origem
-                em atividades realizadas em terra.
-            </p>
-
-            <small>
-                Fonte: PNUMA / UNEP
-            </small>
-
-        </article>
-
-
-        <article class="estatistica">
-
-            <strong>42%</strong>
-
-            <h3>Esgoto doméstico</h3>
-
-            <p>
-                Parte significativa das águas residuais domésticas
-                não recebe tratamento seguro antes de ser devolvida
-                ao ambiente.
-            </p>
-
-            <small>
-                Fonte: UN-Water
-            </small>
-
-        </article>
-
-
-        <article class="estatistica">
-
-            <strong>73%</strong>
-
-            <h3>Desmatamento tropical</h3>
-
-            <p>
-                A expansão agrícola é uma das principais causas
-                da perda de florestas tropicais.
-            </p>
-
-            <small>
-                Fonte: FAO
-            </small>
-
-        </article>
-
-    </div>
-
-
-    <div class="grafico">
-
-        <h3>Visualização das porcentagens</h3>
-
-
-        <div class="barra">
-
+        <div class="cards">
+            <article class="card">
+                <div class="icone">🌳</div>
+                <h3>Desmatamento</h3>
+                <p>A retirada da vegetação deixa o solo exposto à chuva, levando sedimentos para rios e lagos.</p>
+            </article>
+            <article class="card">
+                <div class="icone">🧪</div>
+                <h3>Poluição</h3>
+                <p>Esgoto, resíduos plásticos e fertilizantes contaminam a água e ameaçam as espécies.</p>
+            </article>
+            <article class="card">
+                <div class="icone">🐟</div>
+                <h3>Vida Aquática</h3>
+                <p>A biodiversidade marinha e de água doce precisa de ecossistemas limpos e preservados.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- JANELA 02: DADOS -->
+    <section id="janela2" class="janela">
+        <div class="titulo-secao">
+            <span class="tag">JANELA 02</span>
+            <h2>Números que ajudam a entender <span>o problema</span></h2>
+            <p>Dados globais sobre saneamento, preservação e degradação ambiental.</p>
+        </div>
+
+        <div class="estatisticas">
+            <article class="estatistica">
+                <strong class="contador" data-alvo="80">0%</strong>
+                <h3>Poluição marinha</h3>
+                <p>De origem terrestre (plásticos, produtos químicos e esgoto).</p>
+                <small>Fonte: PNUMA / UNEP</small>
+            </article>
+            <article class="estatistica">
+                <strong class="contador" data-alvo="42">0%</strong>
+                <h3>Esgoto sem tratamento</h3>
+                <p>Água residual lançada diretamente na natureza sem saneamento.</p>
+                <small>Fonte: UN-Water</small>
+            </article>
+            <article class="estatistica">
+                <strong class="contador" data-alvo="73">0%</strong>
+                <h3>Desmatamento tropical</h3>
+                <p>Perda de florestas ligada à expansão agrícola sem controle.</p>
+                <small>Fonte: FAO</small>
+            </article>
+        </div>
+
+        <div class="grafico">
+            <h3>Visualização de Impacto</h3>
+            <div class="barra">
+                <div>Poluição terrestre no oceano</div>
+                <div class="barra-fundo"><div class="barra-preenchida porcentagem80"></div></div>
+                <strong>80%</strong>
+            </div>
+            <div class="barra">
+                <div>Esgoto não tratado</div>
+                <div class="barra-fundo"><div class="barra-preenchida porcentagem42"></div></div>
+                <strong>42%</strong>
+            </div>
+            <div class="barra">
+                <div>Desmatamento associado à agricultura</div>
+                <div class="barra-fundo"><div class="barra-preenchida porcentagem73"></div></div>
+                <strong>73%</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- JANELA 03: ODS & AÇÕES (M5 - Array de Objetos e forEach) -->
+    <section id="janela3" class="janela">
+        <div class="titulo-secao">
+            <span class="tag">JANELA 03 · ODS DA ONU</span>
+            <h2>Ações de Preservação <span>e os ODS</span></h2>
+            <p>Conheça os Objetivos de Desenvolvimento Sustentável (ODS 6, 14 e 15) focados nos ecossistemas aquáticos e terrestres.</p>
+        </div>
+
+        <!-- Filtros Dinâmicos (M6 - filter) -->
+        <div class="filtros-ods">
+            <button class="btn-filtro active" onclick="filtrarODS('todos')">Todos</button>
+            <button class="btn-filtro" onclick="filtrarODS('6')">ODS 6 (Água Limpa)</button>
+            <button class="btn-filtro" onclick="filtrarODS('14')">ODS 14 (Vida Na Água)</button>
+            <button class="btn-filtro" onclick="filtrarODS('15')">ODS 15 (Vida Terrestre)</button>
+        </div>
+
+        <!-- Renderizado dinamicamente via JS (M5) -->
+        <div id="container-ods" class="solucoes"></div>
+
+        <div class="desafio">
+            <div class="desafio-emoji">💙</div>
             <div>
-                Poluição marinha de origem terrestre
+                <span class="tag">DESAFIO ÁGUA VIVA</span>
+                <h3>Você aceita ajudar?</h3>
+                <p>Escolha uma atitude consciente hoje para reduzir seu impacto nos rios e oceanos.</p>
+                <button class="cta" onclick="aceitarDesafio()">Eu topo! 🌊</button>
+                <p id="mensagemDesafio" class="mensagem"></p>
             </div>
+        </div>
+    </section>
 
-            <div class="barra-fundo">
-                <div class="barra-preenchida porcentagem80"></div>
-            </div>
-
-            <strong>80%</strong>
-
+    <!-- JANELA 04: RECUPERAÇÃO -->
+    <section id="janela4" class="janela">
+        <div class="titulo-secao">
+            <span class="tag">JANELA 04</span>
+            <h2>A natureza também consegue <span>se recuperar</span></h2>
+            <p>Com esforços de conservação e tecnologia, os habitats podem renascer.</p>
         </div>
 
+        <div class="recuperacao">
+            <article class="recuperacao-card">
+                <img src="https://lirp.cdn-website.com/c4e8a77d/dms3rep/multi/opt/a0caf4f5-7f34-4c95-8117-4b7dd34a5496-1920w.png" alt="Matas Ciliares">
+                <h3>Matas Ciliares</h3>
+                <p>O reflorestamento nas margens protege o solo e reduz o silte nos rios.</p>
+                <span class="badge">🌱 Regeneração</span>
+            </article>
+            <article class="recuperacao-card">
+                <img src="https://miro.medium.com/v2/resize:fit:2000/1*17Mb5TIF9AE8ftFIDKluLQ.jpeg" alt="Ambientes Fluviais">
+                <h3>Ambientes Fluviais</h3>
+                <p>A remoção de poluentes devolve a vida e a claridade aos leitos d'água.</p>
+                <span class="badge">💧 Proteção</span>
+            </article>
+            <article class="recuperacao-card">
+                <img src="https://wetlandrestoration.com/img/AEgJcSdST0-UL_IMAGEiFiCOk.webp" alt="Áreas Úmidas">
+                <h3>Áreas Úmidas</h3>
+                <p>Brejos e manguezais restaurados servem como filtros naturais da terra.</p>
+                <span class="badge">🌿 Restauração</span>
+            </article>
+        </div>
+    </section>
 
-        <div class="barra">
-
-            <div>
-                Esgoto doméstico
-            </div>
-
-            <div class="barra-fundo">
-                <div class="barra-preenchida porcentagem42"></div>
-            </div>
-
-            <strong>42%</strong>
-
+    <!-- JANELA 05: FERRAMENTAS & SIMULAÇÕES (M6 - Math & Lógica Avançada) -->
+    <section id="janela5" class="janela">
+        <div class="titulo-secao">
+            <span class="tag">JANELA 05</span>
+            <h2>Ferramentas <span>Interativas</span></h2>
+            <p>Utilize nossa calculadora química e nosso simulador de impacto de preservação.</p>
         </div>
 
+        <div class="calculadora-area">
+            <!-- Calculadora de pH -->
+            <div class="calculadora">
+                <h3>Calculadora de pH ([H⁺])</h3>
+                <label for="hplus">Concentração de íons H⁺ (mol/L):</label>
+                <input id="hplus" type="number" step="any" placeholder="Ex.: 0.000001">
 
-        <div class="barra">
+                <div class="exemplos">
+                    <button onclick="exemploPH(0.1)">0,1 (Ácido)</button>
+                    <button onclick="exemploPH(0.000001)">0.000001 (pH 6)</button>
+                    <button onclick="exemploPH(0.0000001)">1e-7 (Neutro)</button>
+                    <button onclick="exemploPH(0.000000001)">1e-9 (Básico)</button>
+                </div>
 
-            <div>
-                Desmatamento tropical ligado à agricultura
+                <button class="botao-calcular" onclick="calcularPH()">Calcular pH</button>
+
+                <div id="resultado" class="resultado">—</div>
+                <p id="textoPH">Digite uma concentração para calcular.</p>
+
+                <!-- Indicador Visual do pH (M6) -->
+                <div class="trilho-ph">
+                    <div id="ponteiro-ph" class="ponteiro-ph"></div>
+                </div>
             </div>
 
-            <div class="barra-fundo">
-                <div class="barra-preenchida porcentagem73"></div>
+            <!-- Simulador de Impacto Ambientais (M6 - Math.random / Math.round) -->
+            <div class="escala-ph">
+                <h3>🎲 Simulador de Impacto Conservacionista</h3>
+                <p>Simule a estimativa de litros de água limpa salvos e árvores mantidas com ações comunitárias.</p>
+                <button class="botao-calcular" onclick="simularImpacto()">Gerar Simulação de Projeto</button>
+
+                <div id="painel-simulacao" class="painel-simulacao" style="display:none; margin-top:20px;">
+                    <p>💧 <strong>Água limpa preservada:</strong> <span id="sim-agua">0</span> Litros/ano</p>
+                    <p>🌳 <strong>Árvores ciliares salvas:</strong> <span id="sim-arvores">0</span> mudas</p>
+                    <p>🐟 <strong>Espécies aquáticas impactadas:</strong> ~<span id="sim-especies">0</span> espécies</p>
+                </div>
             </div>
-
-            <strong>73%</strong>
-
         </div>
-
-    </div>
-
-
-    <div class="fontes">
-
-        <strong>Fontes:</strong>
-
-        <a href="https://www.unep.org/" target="_blank">
-            PNUMA / UNEP
-        </a>
-
-        <a href="https://www.unwater.org/" target="_blank">
-            UN-Water
-        </a>
-
-        <a href="https://www.fao.org/" target="_blank">
-            FAO
-        </a>
-
-    </div>
-
-</section>
-
-
-
-
-
-<section id="janela3" class="janela">
-
-    <div class="titulo-secao">
-
-        <span class="tag">JANELA 03</span>
-
-        <h2>
-            Pequenas atitudes,
-            <span>grandes mudanças</span>
-        </h2>
-
-        <p>
-            A preservação dos ambientes aquáticos depende
-            da participação de governos, empresas, comunidades
-            e cidadãos.
-        </p>
-
-    </div>
-
-
-    <div class="solucoes">
-
-        <article>
-
-            <span>🌱</span>
-
-            <h3>Reflorestar margens</h3>
-
-            <p>
-                Recuperar a vegetação próxima aos rios ajuda
-                a proteger o solo e os habitats.
-            </p>
-
-        </article>
-
-
-        <article>
-
-            <span>♻️</span>
-
-            <h3>Reduzir resíduos</h3>
-
-            <p>
-                Diminuir o lixo e fazer a separação correta
-                dos resíduos evita que materiais cheguem aos rios.
-            </p>
-
-        </article>
-
-
-        <article>
-
-            <span>🚰</span>
-
-            <h3>Tratar o esgoto</h3>
-
-            <p>
-                O saneamento básico é fundamental para manter
-                a qualidade da água.
-            </p>
-
-        </article>
-
-
-        <article>
-
-            <span>🌾</span>
-
-            <h3>Produção sustentável</h3>
-
-            <p>
-                Práticas agrícolas responsáveis podem reduzir
-                erosão e contaminação dos rios.
-            </p>
-
-        </article>
-
-
-        <article>
-
-            <span>🔎</span>
-
-            <h3>Monitorar</h3>
-
-            <p>
-                Monitorar a qualidade da água ajuda a identificar
-                problemas e avaliar soluções.
-            </p>
-
-        </article>
-
-
-        <article>
-
-            <span>📢</span>
-
-            <h3>Conscientizar</h3>
-
-            <p>
-                Compartilhar informações pode incentivar outras
-                pessoas a proteger os ambientes aquáticos.
-            </p>
-
-        </article>
-
-    </div>
-
-
-    <div class="desafio">
-
-        <div class="desafio-emoji">
-            💙
-        </div>
-
-        <div>
-
-            <span class="tag">
-                DESAFIO ÁGUA VIVA
-            </span>
-
-            <h3>
-                Você aceita ajudar?
-            </h3>
-
-            <p>
-                Escolha uma atitude: reduzir o uso de plástico,
-                economizar água, não jogar lixo no chão ou
-                conversar com alguém sobre a importância dos rios.
-            </p>
-
-            <button class="cta" onclick="aceitarDesafio()">
-                Eu topo! 🌊
-            </button>
-
-            <p id="mensagemDesafio" class="mensagem">
-            </p>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-
-<section id="janela4" class="janela">
-
-    <div class="titulo-secao">
-
-        <span class="tag">JANELA 04</span>
-
-        <h2>
-            A natureza também consegue
-            <span>se recuperar</span>
-        </h2>
-
-        <p>
-            Quando os impactos diminuem e existem ações de proteção
-            e restauração, alguns ambientes podem começar a se recuperar.
-        </p>
-
-    </div>
-
-
-    <div class="recuperacao">
-
-
-        <article class="recuperacao-card">
-
-            <img
-                src="https://lirp.cdn-website.com/c4e8a77d/dms3rep/multi/opt/a0caf4f5-7f34-4c95-8117-4b7dd34a5496-1920w.png"
-                alt="Área em recuperação"
-            >
-
-            <h3>
-                Matas ciliares
-            </h3>
-
-            <p>
-                O plantio e a regeneração de árvores nas margens
-                ajudam a proteger o solo e melhorar o habitat.
-            </p>
-
-            <span class="badge">
-                🌱 Em recuperação
-            </span>
-
-        </article>
-
-
-        <article class="recuperacao-card">
-
-            <img
-                src="https://miro.medium.com/v2/resize:fit:2000/1*17Mb5TIF9AE8ftFIDKluLQ.jpeg"
-                alt="Ambiente fluvial"
-            >
-
-            <h3>
-                Ambientes fluviais
-            </h3>
-
-            <p>
-                Projetos de conservação podem proteger rios,
-                animais e comunidades que dependem desses ambientes.
-            </p>
-
-            <span class="badge">
-                💧 Proteção
-            </span>
-
-        </article>
-
-
-        <article class="recuperacao-card">
-
-            <img
-                src="https://wetlandrestoration.com/img/AEgJcSdST0-UL_IMAGEiFiCOk.webp"
-                alt="Área úmida"
-            >
-
-            <h3>
-                Áreas úmidas
-            </h3>
-
-            <p>
-                A restauração de áreas úmidas pode conservar habitats
-                e favorecer diversas espécies.
-            </p>
-
-            <span class="badge">
-                🌿 Restauração
-            </span>
-
-        </article>
-
-    </div>
-
-
-    <div class="coral">
-
-        <img
-            src="https://keysweekly.com/wp-content/uploads/2019/12/CRF-Outplants.jpg"
-            alt="Restauração de corais"
-        >
-
-        <div>
-
-            <span class="tag">
-                RESTAURAÇÃO MARINHA
-            </span>
-
-            <h3>
-                Recifes também podem ser restaurados
-            </h3>
-
-            <p>
-                Projetos de restauração utilizam técnicas científicas
-                para ajudar a recuperar habitats de corais.
-            </p>
-
-        </div>
-
-    </div>
-
-
-    <div class="esperanca">
-
-        <span>🌎</span>
-
-        <div>
-
-            <h3>
-                Esperança com ação
-            </h3>
-
-            <p>
-                Proteger os ambientes que ainda estão preservados
-                e restaurar os que foram degradados são estratégias
-                importantes para conservar a biodiversidade.
-            </p>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-
-
-<section id="janela5" class="janela">
-
-    <div class="titulo-secao">
-
-        <span class="tag">JANELA 05</span>
-
-        <h2>
-            Calculadora de
-            <span>pH da água</span>
-        </h2>
-
-        <p>
-            Digite a concentração de íons H⁺ em mol/L
-            para calcular aproximadamente o pH.
-        </p>
-
-    </div>
-
-
-    <div class="calculadora-area">
-
-
-        <div class="calculadora">
-
-            <label>
-                Concentração de H⁺ (mol/L)
-            </label>
-
-            <input
-                id="hplus"
-                type="number"
-                step="any"
-                placeholder="Ex.: 0.000001"
-            >
-
-
-            <div class="exemplos">
-
-                <button onclick="exemploPH(0.1)">
-                    0,1
-                </button>
-
-                <button onclick="exemploPH(0.001)">
-                    0,001
-                </button>
-
-                <button onclick="exemploPH(0.000001)">
-                    0,000001
-                </button>
-
-                <button onclick="exemploPH(0.000000001)">
-                    0,000000001
-                </button>
-
-            </div>
-
-
-            <button
-                class="botao-calcular"
-                onclick="calcularPH()"
-            >
-                Calcular pH
-            </button>
-
-
-            <div id="resultado" class="resultado">
-                —
-            </div>
-
-
-            <p id="textoPH">
-                Digite uma concentração para calcular.
-            </p>
-
-        </div>
-
-
-        <div class="escala-ph">
-
-            <h3>
-                Escala de pH
-            </h3>
-
-
-            <div class="escala">
-
-                <span>0</span>
-                <span>2</span>
-                <span>4</span>
-                <span>6</span>
-
-                <span class="neutro">
-                    7
-                </span>
-
-                <span>8</span>
-                <span>10</span>
-                <span>12</span>
-                <span>14</span>
-
-            </div>
-
-
-            <div class="legenda">
-
-                <span>🔴 Ácido</span>
-
-                <span>🟢 Neutro</span>
-
-                <span>🔵 Básico</span>
-
-            </div>
-
-
-            <p>
-                Quanto menor o pH, mais ácida é a solução.
-                Quanto maior, mais básica.
-            </p>
-
-        </div>
-
-    </div>
-
-
-    <div class="formula">
-
-        <strong>
-            Fórmula:
-        </strong>
-
-        pH = −log₁₀([H⁺])
-
-        <br><br>
-
-        Exemplo:
-
-        <br>
-
-        [H⁺] = 0,000001 mol/L
-
-        →
-
-        pH = 6
-
-    </div>
-
-</section>
+    </section>
 
 </main>
 
-
 <footer>
-
-    <p>
-        💧 <strong>Água Viva</strong>
-        · Projeto escolar de educação ambiental
-    </p>
-
-    <p>
-        Dados: FAO, UN-Water e PNUMA/UNEP.
-    </p>
-
+    <p>💧 <strong>Água Viva</strong> · Projeto escolar de educação ambiental</p>
+    <p>Fontes: FAO, UN-Water e PNUMA/UNEP.</p>
 </footer>
 
-
 <script src="script.js"></script>
-
 </body>
 </html>
